@@ -1,6 +1,6 @@
 {
   "name": "default",
-  "version": "1.9.3",
+  "version": "1.9.4",
   "description": "The default theme for Omeka S.",
   "main": "gulpfile.js",
   "scripts": {
